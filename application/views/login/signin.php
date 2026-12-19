@@ -61,7 +61,7 @@
               <div class="text-danger error-msg"><?=$this->session->flashdata('error')?></div>
               <div class="text-success error-msg"><?=$this->session->flashdata('message')?></div>
               </div>
-              <button class="loginButton" tabindex="0" type="sumbit" id="login">
+              <button class="loginButton" tabindex="0" type="submit" id="login">
                 Log In
               </button>
               

@@ -80,7 +80,7 @@ class Welcome extends MY_Controller {
 	}
 	public function login()
 	{
-		
+		$redirect = base_url();
 		$this->form_validation->set_rules('username','Username','required');
 		$this->form_validation->set_rules('password', "Password", 'required');
 		
@@ -88,7 +88,6 @@ class Welcome extends MY_Controller {
 			$res = $this->varaha_model->login($this->input->post('username'),$this->input->post('password'));
 			$type = isset($_POST['type']) ? $_POST['type']: 0;
 			// $this->varaha->print_arrays($res);
-			$redirect = base_url();
 			
 			if($res==1){
 				$this->session->set_flashdata('message', "Login Successfully.");
